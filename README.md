@@ -34,7 +34,7 @@ console.log(filled.added); // ['/components/schemas/User/example']
 console.log(validateExamples(filled.document)); // []
 ```
 
-CLI after build: `node dist/cli.js fill spec.json` prints the fill result as JSON and exits 0; `node dist/cli.js check spec.json` prints `pointer: message` lines and exits 1 when issues exist. Both commands exit 2 on usage, IO, parse or limit errors and write the error code to stderr.
+CLI after `npm ci && npm run build` in a clone: `node dist/bin.js fill spec.json` prints the fill result as JSON and exits 0; `node dist/bin.js check spec.json` prints `pointer: message` lines and exits 1 when issues exist. Both commands exit 2 on usage, IO, parse or limit errors and write the error code to stderr.
 
 ## API
 
