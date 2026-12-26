@@ -9,7 +9,7 @@
 | Vitest | Tests | Tests in `test/cli.test.ts` and `test/index.test.ts` use `describe`, `it`, `expect` and `vi`. |
 | Biome | Lint and format | One tool for both, single config file. |
 | gitleaks | Secret scanning | Runs locally and in CI. |
-| GitHub Actions + Dependabot | CI wrapper and updates | Runs the same local gates on Linux and Windows. |
+| GitHub Actions | CI wrapper | Runs the same local gates on Linux and Windows. |
 
 ## Discarded
 

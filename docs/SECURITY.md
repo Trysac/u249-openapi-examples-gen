@@ -31,7 +31,6 @@ Not defended:
 
 - The package has no runtime dependencies.
 - Development dependencies are limited to the toolchain used by the repository.
-- Dependabot opens weekly updates for npm packages and GitHub Actions.
 - Commit the generated `package-lock.json` so installs are reproducible.
 
 ## Code
